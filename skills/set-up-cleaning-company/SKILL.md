@@ -17,11 +17,11 @@ Read, one or two calls at a time, and compare with [what the setup holds](../../
 4. `ghl_locations_get_getcustomfields_60f91da9`, `ghl_locations_get_gettags_296aa530`, `ghl_opportunities_get_getpipelines_5e945698`.
 5. `list_workflows`: what is switched on.
 
-Answer with one short list: ready, missing, and the one step to do next. Only what matters for the first customer comes first, in this order: time zone and hours, one team, price rules, request form, a test on themselves, then automations. Do not ask ten questions at once; three at most.
+Answer with one short list: ready, missing, and the one step to do next. First what the first customer needs, in this order: time zone and hours, one team, price rules, request form, a test on themselves, then automations. Ask three questions at most.
 
 ## Price rules
 
-This is the part only the owner can give. Ask for their price list as they have it, also as a photo or old message. Put it in the order of [price rules](../../references/price-rules.md), mark every gap with "not given", and do not fill one with a usual price.
+This is the part only the owner can give. Ask for their price list as they have it, also as a photo or old message. Put it in the order of [price rules](../../references/price-rules.md), mark every gap "not given", never a usual price.
 
 Then test it: three homes from their own memory, small, middle and large. Work each out step by step and ask whether the number is right. If not, find the rule that is wrong. Do not bend the sum.
 
@@ -37,12 +37,13 @@ After a yes, each as in [before any change](../../references/approval.md):
 
 ## What the owner does by hand
 
-Say where, and give the exact names or texts to enter:
+Say where, with exact names or texts to enter:
 
 - calendars, team members, hours and lengths: Settings, Calendars
 - fields with a list of choices: Settings, Custom Fields; the tools have no place for the choices
 - stages, the request form and the page
-- switching automations on: Automation, one at a time, after a test request on themselves. First the ones about a request, a booking, the reminder and access. Offers to past customers last, and not before an import of old contacts is finished
+- before any automation: Business Email, a person in each Add Task, all business values, an own sending domain, see [automations](../../references/crm-setup.md). A gap gives no error
+- switching automations on: Automation, helpers first, then one at a time after a test. First the ones about a request, a booking, the reminder and access. Offers to past customers last, and not before an import of old contacts is finished
 
 Business texting in the US needs a registered number, which takes time. Email works from the first day. Money for texts, calls and AI minutes is separate; the account shows it.
 

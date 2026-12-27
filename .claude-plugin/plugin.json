@@ -1,7 +1,7 @@
 {
   "name": "makebox-cleaning-business-crm",
   "displayName": "Cleaning Business CRM by MakeBox",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Run your cleaning business CRM from Claude: answer requests, quote by your own price rules, plan regular visits, ask for reviews. It works with the CRM you connect through MakeBox, ours or your GoHighLevel; the plugin alone is not a CRM. Claude is told to ask before changes. You get all MakeBox tools for GoHighLevel, not only cleaning work: more than 700 actions for contacts, conversations, calendars, deals, workflows, invoices, emails, social posts and more. One MakeBox plan covers all the tools and all MakeBox plugins for GoHighLevel.",
   "author": {
     "name": "MakeBox AI",

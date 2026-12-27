@@ -23,10 +23,11 @@ To fill them: `ghl_contacts_put_updatecontact_2a40756a` with only `customFields`
 
 ## Tags
 
-`cleaning-new`, `cleaning-regular`, `cleaning-win-back`, `cleaning-no-access`, `cleaning-review-asked`, `cleaning-no-marketing`.
+`cleaning-new`, `cleaning-regular`, `cleaning-win-back`, `cleaning-no-access`, `cleaning-review-asked`, `cleaning-no-marketing`, `cleaning-booked`, `cleaning-stopped`, `cleaning-offered`.
 
 - `cleaning-regular` keeps a regular customer from getting a confirmation for each visit and offers for one-time customers. It goes on before the visits are booked. Off with `ghl_contacts_delete_removetags_d721bf40` when they stop.
 - `cleaning-review-asked` is on for 180 days after a review request. The automation "Review pause" takes it off.
+- `cleaning-booked` (a visit is ahead), `cleaning-stopped` (visits paused or stopped) and `cleaning-offered` (regular visits were already offered) are set by the automations. Do not add or remove them by hand.
 - `cleaning-no-marketing`: no offers and no review requests. Messages about a booked visit still go out.
 
 Add a tag with `ghl_contacts_post_addtags_da5c7870`. A tag can start an automation: say so.
@@ -39,7 +40,7 @@ New clients: New request, Details needed, Walkthrough booked, Quote sent, Booked
 
 ## Business values
 
-`ghl_locations_get_getcustomvalues_66c4104c`: Company name, Request link, Review link, Change notice hours, Service area, Owner first name, Cleaning price rules. The last one is internal: never put its text or its merge name in a message. In a new account the values are empty. An empty one leaves a hole in the messages, so all that the messages use are filled in before the first automation goes on.
+`ghl_locations_get_getcustomvalues_66c4104c`: Company name, Request link, Review link, Change notice hours, Service area, Owner first name, Privacy link, Terms link, Cleaning price rules. The last one is internal: never put its text or its merge name in a message. In a new account the values are empty. An empty one leaves a hole in the messages, so all that the messages use are filled in before the first automation goes on.
 
 ## Calendars
 
@@ -47,6 +48,13 @@ In a new account the calendars can already be active, with sample hours. Active 
 
 ## Automations
 
-New request, Quote follow-up, Cleaning booked, Visit reminder, After the cleaning, One time to regular, Win back, Could not get in, Review pause. They arrive switched off. `list_workflows` shows which ones run; `get_workflow_definition` shows the steps, if the location allows it. If it does not, say that you see only the names and the status.
+New request, Quote follow-up, Cleaning booked, Visit reminder, After the cleaning, One time to regular, Win back, Could not get in, Review pause, Walkthrough booked, and helpers A to E. The helpers send nothing: they keep tags and stages right, so the others stop in time. They arrive switched off. `list_workflows` shows which ones run; `get_workflow_definition` shows the steps, if the location allows it. If it does not, say that you see only the names and the status.
 
-You do not switch them on in these skills. The owner does it in the CRM, one at a time, after a test on themselves.
+You do not switch them on in these skills. The owner does it in the CRM, all helpers first, then the others one at a time, each after a test on themselves.
+
+Four things the template cannot bring, to be done before that. Without them nothing shows an error, the step is just skipped or the message is not seen:
+
+- **Business Email** in Settings, Business Profile. The letters "Tell the owner" about a new request, a walkthrough, an unanswered quote or no access go there. Empty: no letter.
+- **Who gets the tasks:** in New request, Quote follow-up and Could not get in, open Add Task and choose a person in Assign to. Empty: no task.
+- **All business values** above.
+- **The company's own sending domain** in Settings, Email Services. Letters from the shared address can land in spam. Check the test letter there too.
