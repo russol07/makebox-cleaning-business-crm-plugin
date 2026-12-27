@@ -39,7 +39,11 @@ New clients: New request, Details needed, Walkthrough booked, Quote sent, Booked
 
 ## Business values
 
-`ghl_locations_get_getcustomvalues_66c4104c`: Company name, Request link, Review link, Change notice hours, Service area, Owner first name, Cleaning price rules. The last one is internal: never put its text or its merge name in a message.
+`ghl_locations_get_getcustomvalues_66c4104c`: Company name, Request link, Review link, Change notice hours, Service area, Owner first name, Cleaning price rules. The last one is internal: never put its text or its merge name in a message. In a new account the values are empty. An empty one leaves a hole in the messages, so all that the messages use are filled in before the first automation goes on.
+
+## Calendars
+
+In a new account the calendars can already be active, with sample hours. Active does not mean ready: ask the owner to confirm the hours and the team of each one before the first booking. Links to calendars differ in every account: read them from this CRM, never reuse one from somewhere else.
 
 ## Automations
 

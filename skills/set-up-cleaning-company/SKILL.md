@@ -12,7 +12,7 @@ description: Set up or check the CRM of a cleaning company, with teams and calen
 Read, one or two calls at a time, and compare with [what the setup holds](../../references/crm-setup.md):
 
 1. `get_location_summary`: name and time zone.
-2. `ghl_calendars_get_getcalendars_8039c35a`: which team calendars are active, their hours and members.
+2. `ghl_calendars_get_getcalendars_8039c35a`: which team calendars are active, their hours and members. Active is not ready: a new account has sample hours. Until the owner confirms hours and teams, the answer to "can we book?" is "not yet".
 3. `ghl_locations_get_getcustomvalues_66c4104c`: price rules, company name, links.
 4. `ghl_locations_get_getcustomfields_60f91da9`, `ghl_locations_get_gettags_296aa530`, `ghl_opportunities_get_getpipelines_5e945698`.
 5. `list_workflows`: what is switched on.
