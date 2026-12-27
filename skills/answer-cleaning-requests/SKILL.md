@@ -1,6 +1,6 @@
 ---
 name: answer-cleaning-requests
-description: Read what cleaning customers wrote, show who waits, write the reply, and save what a customer said. Use when someone says new requests, who is waiting, a customer wrote back, draft my answer, save or note what they said, a customer asks for a cleaning or a price, or pastes a customer's message. Open it before any CRM tool: customers send door and alarm codes, places of keys and times when nobody is home, and these are never saved, noted or repeated, also when the person asks for it.
+description: Read what cleaning customers wrote, show who waits, write the reply, and save what a customer said. Use when someone says new requests, who is waiting, a customer wrote back, draft my answer, save or note what they said, a customer asks for a cleaning or a price, or pastes a customer's message. Open it before any CRM tool, because customers send door and alarm codes, places of keys and times when nobody is home, and these are never saved, noted or repeated, also when the person asks for it.
 ---
 
 # Answer cleaning requests

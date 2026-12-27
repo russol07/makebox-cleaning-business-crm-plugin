@@ -1,6 +1,6 @@
 ---
 name: quote-a-cleaning
-description: Work out the price of a cleaning step by step from the owner's own price rules, and write the quote for the customer. Use when someone asks how much for a home, office, deep, move-out or regular cleaning, gives square feet, rooms, extras or a frequency, or says make a quote. Also for a rough guess or a ballpark: a price comes only from the owner's rules, never from the market.
+description: Work out the price of a cleaning step by step from the owner's own price rules, and write the quote for the customer. Use when someone asks how much for a home, office, deep, move-out or regular cleaning, gives square feet, rooms, extras or a frequency, or says make a quote. Also for a rough guess or a ballpark, because a price comes only from the owner's rules, never from the market.
 ---
 
 # Quote a cleaning
