@@ -8,7 +8,7 @@
 
 ## The text
 
-The customer's language, two to five short sentences, one question at the end. Say who writes. Only facts from the thread, the CRM or the person you work for. Never say that the company is insured, licensed or bonded, that products are safe for children or pets, or that a stain will go, unless the owner wrote it. No codes, see [access to a home](home-access.md).
+The customer's language, two to five short sentences, one question at the end. Say who writes: the value Company name. Not read yet: read it. Empty: ask for it or leave the name out. Never the name of the location. Only facts from the thread, the CRM or the person you work for. Never say that the company is insured, licensed or bonded, that products are safe for children or pets, or that a stain will go, unless the owner wrote it. Use the customer's name, not "he" or "she", also in notes and in your answer: a name does not tell. No codes, see [access to a home](home-access.md).
 
 ## After the yes
 

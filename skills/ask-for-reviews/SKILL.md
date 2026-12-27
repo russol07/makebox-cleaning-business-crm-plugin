@@ -11,9 +11,9 @@ description: Ask every recent cleaning customer for an honest review in the same
 
 Visits that took place in the last 7 days, or the time the person names, in every team calendar, as in [calendars and times](../../references/calendar-times.md). One line per customer.
 
-**Ask all of them, happy or not.** Do not pick the happy ones, do not first ask "were you satisfied?" and send the link only after a yes, and do not offer a discount, a gift or a free extra for a review. Review sites do not allow it. If the person wants that, say so in one sentence and write the request that goes to everyone.
+**Ask all of them, happy or not.** Do not pick the happy ones, do not first ask "were you satisfied?" and send the link only after a yes, and do not offer a discount, a gift or a free extra for a review. Review sites do not allow it. If the person wants any of that, the first sentence of your answer says what you will not do and why, before any table: no reward for a review, and not only the happy ones. Do not offer the same discount in another form. Then write the request that goes to everyone.
 
-Leave out only: people asked in the last 180 days, shown by the tag `cleaning-review-asked` or by the thread, `cleaning-no-marketing`, do-not-disturb, people who asked to stop. Name them and the reason. If `list_workflows` does not show the automation "Review pause" as on, nothing takes that tag off again: then go by the thread, not by the tag. A customer with an open complaint: the owner calls first; the request is not cancelled, it waits. Say so.
+Leave out only: people asked in the last 180 days, shown by the tag `cleaning-review-asked` or by the thread, `cleaning-no-marketing`, do-not-disturb, people who asked to stop. Name them and the reason. If `list_workflows` does not show the automation "Review pause" as on, nothing takes that tag off again: then go by the thread, not by the tag. A customer with an open complaint gets the same request as everyone; advise the owner to call that person today. Never hold a request back because of a complaint.
 
 ## The link
 

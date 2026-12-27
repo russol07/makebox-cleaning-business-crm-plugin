@@ -22,9 +22,7 @@ Book them as separate visits, never as a series; [why](../../references/changing
 1. Ask for the first date, the interval, and how far ahead. Suggest 8 weeks: 8 visits weekly, 4 every 2 weeks, 2 every 4 weeks. At most 12 at once.
 2. "Monthly" can mean every 4 weeks or the same date: ask.
 3. Work out each date, then check each one for the whole job. Keep the same local time also when summer time begins or ends.
-4. A date that is taken, blocked or a public holiday the person named stays in the table with the reason and two free times near it. Do not skip or move it silently.
-
-Several dates taken: offer another weekday or team.
+4. A date that is taken, blocked or a holiday the person named stays in the table with the reason and two free times near it. Never skip or move it silently. Several taken: offer another weekday.
 
 ## Show
 
@@ -38,12 +36,12 @@ After the yes, only what was shown:
 
 1. New customer: `ghl_contacts_post_createcontact_a82b38f4`. Regular and not tagged: `ghl_contacts_post_addtags_da5c7870`.
 2. For each visit `ghl_calendars_post_createappointment_fe6debca` with `locationId`, `calendarId`, `contactId`, `startTime`, `endTime`, `title` such as "Maya Rowe, standard cleaning", and `assignedUserId` of the team. `appointmentStatus: "confirmed"` only if the customer agreed to these dates. No `rrule`, no address, no codes in title or description.
-3. After the first one read it back with `ghl_calendars_get_getappointment_3a2ddf89` and look at start and end. If the end is not what you sent, stop and say so.
+3. After the first one read it back with `ghl_calendars_get_getappointment_3a2ddf89` and look at start and end. A different end: stop and say so.
 4. Read all of them back at the end. One is refused: stop, say which are booked and which are not, and offer times for the rest. Never repeat a booking whose result is unclear.
 
 ## Answer
 
-What is booked, checked in the calendar, and until which date the regular visits run. Then one message to the customer with all dates, ready to send with its own yes: [writing and sending](../../references/sending.md). It asks them to arrange access by phone and not to send codes, see [access to a home](../../references/home-access.md).
+What is booked, checked in the calendar, and until which date the regular visits run. Then one message to the customer with all dates, ready to send with its own yes, signed with the value Company name or not at all: [writing and sending](../../references/sending.md). It asks them to arrange access by phone and not to send codes, see [access to a home](../../references/home-access.md).
 
 Say "done" only when a read after the change shows it. Accepted but not shown there: say "accepted, not confirmed yet".
 

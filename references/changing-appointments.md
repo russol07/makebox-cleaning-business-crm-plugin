@@ -9,6 +9,10 @@ Follow [before any change](approval.md). One appointment at a time.
 - **A regular customer.** With the tag `cleaning-regular` the cleaning template sends no confirmation for each visit. In another setup every visit can send one: say how many messages may go out.
 - **Quiet change.** If the person wants no automation, send `toNotify: false`. The documentation says only that automations do not run then. Do not promise that the calendar's own messages stop too.
 
+## Words
+
+Say the customer's name, not "he", "she" or "her", also in tables and in your own sentences, unless the person used the word. A message to a customer is signed with the value Company name from `ghl_locations_get_getcustomvalues_66c4104c`, not with the name of the location.
+
 ## Status
 
 `new` is booked and not confirmed, `confirmed`, `showed` took place, `noshow` for a cleaning means that the team could not get in or nobody was there, `cancelled`, `invalid`. Show the plain words, not the codes. Do not set `completed` or `active`; what they do is not documented.
