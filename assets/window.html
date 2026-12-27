@@ -1,0 +1,499 @@
+<!doctype html>
+<meta charset="utf-8" /><meta
+  name="viewport"
+  content="width=device-width,initial-scale=1"
+/><title>Cleaning Company</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --a: #1d4ed8;
+    --bg: light-dark(#fff, #1c1c1b);
+    --ink: light-dark(#1a1917, #f2f1ee);
+    --mute: light-dark(#66635d, #b3b0a9);
+    --line: light-dark(#e3e0d9, #3b3a38);
+    --soft: light-dark(#f7f6f3, #282726);
+    --d: light-dark(#1d4ed8, #93b4ff);
+  }
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    margin: 0;
+    padding: 16px;
+    background: var(--bg);
+    color: var(--ink);
+    font:
+      15px/1.5 system-ui,
+      sans-serif;
+  }
+  main {
+    max-width: 760px;
+    margin: auto;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px;
+  }
+  h1 {
+    font-size: 19px;
+    line-height: 1.3;
+    margin: 0 0 4px;
+  }
+  h2 {
+    font-size: 15px;
+    line-height: 1.35;
+    margin: 0;
+  }
+  p {
+    margin: 0;
+  }
+  .m {
+    color: var(--mute);
+    font-size: 14px;
+  }
+  .r {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 14px;
+  }
+  button {
+    font:
+      600 15px system-ui,
+      sans-serif;
+    min-height: 44px;
+    padding: 0 16px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: none;
+    color: inherit;
+    cursor: pointer;
+  }
+  button.go {
+    background: var(--ink);
+    color: var(--bg);
+    border-color: var(--ink);
+  }
+  button[aria-pressed="true"] {
+    border-color: var(--d);
+    box-shadow: inset 0 0 0 1px var(--d);
+  }
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  [tabindex]:focus-visible {
+    outline: 3px solid var(--d);
+    outline-offset: 2px;
+  }
+  .t {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 4px 9px;
+    font-size: 14px;
+  }
+  .t b {
+    font-weight: 500;
+    color: var(--mute);
+    font-size: 12px;
+    margin-left: 6px;
+  }
+  textarea {
+    width: 100%;
+    min-height: 90px;
+    margin-top: 12px;
+    padding: 10px;
+    font:
+      14px/1.5 system-ui,
+      sans-serif;
+    color: inherit;
+    background: var(--soft);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+  }
+  .top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .pr {
+    text-align: right;
+    flex: none;
+  }
+  .pr b {
+    display: block;
+    font-size: 34px;
+    line-height: 1.1;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+  h2 {
+    margin: 20px 0 8px;
+  }
+  .op {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .op button {
+    font-size: 14px;
+    font-weight: 500;
+    padding: 0 14px;
+  }
+  .op button[aria-pressed="true"] {
+    background: var(--d);
+    border-color: var(--d);
+    color: var(--bg);
+  }
+  .op button small {
+    font-size: 13px;
+    margin-left: 6px;
+  }
+  .st {
+    margin-top: 20px;
+    border-top: 1px solid var(--line);
+  }
+  .st div {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 9px 0;
+    border-bottom: 1px dashed var(--line);
+    font-variant-numeric: tabular-nums;
+  }
+  .st div span:last-child {
+    white-space: nowrap;
+  }
+  .st .sum {
+    border-bottom: 0;
+    font-weight: 700;
+    font-size: 17px;
+  }
+  ul {
+    margin: 4px 0 0;
+    padding-left: 20px;
+  }
+  @media (max-width: 480px) {
+    .pr b {
+      font-size: 28px;
+    }
+  }
+  #nx {
+    margin-top: 18px;
+    border-top: 1px solid var(--line);
+    padding-top: 14px;
+  }
+  #nx p {
+    font-weight: 600;
+    font-size: 14px;
+  }
+  #nx div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+  }
+  #nx button {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.35;
+    text-align: left;
+    padding: 8px 14px;
+    border-radius: 12px 12px 12px 4px;
+    background: var(--soft);
+  }
+</style>
+<main>
+  <div class="top">
+    <div>
+      <h1 id="ti"></h1>
+      <p class="m" id="su"></p>
+    </div>
+    <div class="pr" aria-live="polite"><b id="to"></b><span class="m" id="pe"></span></div>
+  </div>
+  <h2 id="h1"></h2>
+  <div class="op" id="ty" role="group"></div>
+  <h2 id="h2"></h2>
+  <div class="op" id="fr" role="group"></div>
+  <h2 id="h3"></h2>
+  <div class="op" id="ex" role="group"></div>
+  <div class="st" id="st"></div>
+  <p id="fi"></p>
+  <p class="m" id="nt" style="margin-top: 8px"></p>
+  <div id="qu" hidden>
+    <h2 id="h4"></h2>
+    <ul id="ql"></ul>
+  </div>
+  <div class="r" id="act"></div>
+  <p class="m" id="say" role="status" style="margin-top: 10px"></p>
+</main>
+<script>
+  {
+    const D = /*DATA*/ {
+      "title": "Cleaning quote for Maya R.",
+      "summary": "1,400 sq ft, 3 bedrooms, 2 bathrooms",
+      "currency": "$",
+      "base": [
+        {
+          "name": "1,001 to 1,500 sq ft",
+          "price": 150
+        },
+        {
+          "name": "1 bathroom more",
+          "price": 20
+        }
+      ],
+      "types": [
+        {
+          "id": "standard",
+          "name": "Standard",
+          "factor": 1,
+          "on": true
+        },
+        {
+          "id": "deep",
+          "name": "Deep",
+          "factor": 1.5,
+          "on": false
+        }
+      ],
+      "frequency": [
+        {
+          "id": "once",
+          "name": "One time",
+          "percent": 0,
+          "on": false
+        },
+        {
+          "id": "w1",
+          "name": "Every week",
+          "percent": 15,
+          "on": false
+        },
+        {
+          "id": "w2",
+          "name": "Every 2 weeks",
+          "percent": 10,
+          "on": true
+        },
+        {
+          "id": "w4",
+          "name": "Every 4 weeks",
+          "percent": 5,
+          "on": false
+        }
+      ],
+      "extras": [
+        {
+          "id": "oven",
+          "name": "Inside oven",
+          "price": 30,
+          "on": true
+        },
+        {
+          "id": "fridge",
+          "name": "Inside fridge",
+          "price": 25,
+          "on": false
+        },
+        {
+          "id": "windows",
+          "name": "Interior windows",
+          "price": 40,
+          "on": false
+        }
+      ],
+      "discountExtras": false,
+      "firstVisitFull": true,
+      "minimum": 110,
+      "roundTo": 1,
+      "roundUp": false,
+      "tax": "Sales tax not included.",
+      "questions": ["Which day suits Maya?"],
+      "labels": {
+        "next": "Ask next",
+        "note": "Nothing in your CRM changes until you confirm in the chat.",
+        "sent": "Your choice is in the message box. Send it to continue.",
+        "copied": "Copied. Paste it into the chat.",
+        "copyThis": "Copy this text into the chat.",
+        "type": "Type of cleaning",
+        "often": "How often",
+        "extras": "Extras",
+        "visit": "per visit",
+        "minimum": "Up to your minimum",
+        "rounding": "Rounding",
+        "total": "Price per visit",
+        "first": "First visit, full price",
+        "ask": "Still open",
+        "use": "Use this quote"
+      },
+      "next": [
+        "How much is a deep clean for 1,400 square feet with 2 bathrooms, by my price rules?",
+        "Book Maya Rowe every 2 weeks on Tuesday at 9, for the next 8 weeks.",
+        "What else can you do in my GoHighLevel?"
+      ]
+    } /*END*/;
+    const $ = (s) => document.querySelector(s),
+      el = (t, c, x) => {
+        const e = document.createElement(t);
+        if (c) e.className = c;
+        if (x != null) e.textContent = x;
+        return e;
+      },
+      n = (v) => (v == null ? "–" : Number(v).toLocaleString());
+    const send = async (t, only) => {
+      const s = $("#say");
+      if (!only && typeof sendPrompt === "function") {
+        sendPrompt(t);
+        s.textContent = D.labels.sent;
+        return;
+      }
+      try {
+        await navigator.clipboard.writeText(t);
+        s.textContent = D.labels.copied;
+      } catch {
+        let a = $("#cp");
+        if (!a) {
+          a = el("textarea");
+          a.id = "cp";
+          a.setAttribute("aria-label", D.labels.copyThis);
+          s.after(a);
+        }
+        a.value = t;
+        a.select();
+        s.textContent = D.labels.copyThis;
+      }
+    };
+    const btn = (x, f, go) => {
+      const b = el("button", go ? "go" : "", x);
+      b.type = "button";
+      b.onclick = f;
+      return b;
+    };
+    const L = D.labels,
+      R = (v) => Math.round((v + Number.EPSILON) * 100) / 100,
+      cur = (v) =>
+        (v < 0 ? "-" : "") +
+        (D.currency || "") +
+        Math.abs(v).toLocaleString(undefined, {
+          minimumFractionDigits: v % 1 ? 2 : 0,
+          maximumFractionDigits: 2
+        }),
+      T = (D.types || []).map((x) => ({ ...x })),
+      F = (D.frequency || []).map((x) => ({ ...x })),
+      X = (D.extras || []).map((x) => ({ ...x }));
+    const calc = (first) => {
+      const s = D.base.map((b) => [b.name, b.price]),
+        b = R(D.base.reduce((a, x) => a + x.price, 0)),
+        t = T.find((x) => x.on),
+        f = F.find((x) => x.on);
+      let v = b;
+      if (t && t.factor !== 1) {
+        v = R(b * t.factor);
+        s.push([t.name + " × " + t.factor, R(v - b)]);
+      }
+      const e = X.filter((x) => x.on),
+        es = R(e.reduce((a, x) => a + x.price, 0));
+      e.forEach((x) => s.push([x.name, x.price]));
+      const d = !first && f && f.percent ? R(((D.discountExtras ? v + es : v) * f.percent) / 100) : 0;
+      v = R(v + es - d);
+      if (d) s.push([f.name + ", " + f.percent + "%", -d]);
+      if (D.minimum && v < D.minimum) {
+        s.push([L.minimum, R(D.minimum - v)]);
+        v = D.minimum;
+      }
+      if (D.roundTo) {
+        const q = R((D.roundUp ? Math.ceil : Math.round)(R(v / D.roundTo)) * D.roundTo);
+        if (q !== v) {
+          s.push([L.rounding, R(q - v)]);
+          v = q;
+        }
+      }
+      return { s, v, t, f, e };
+    };
+    const fst = () => {
+      const f = F.find((x) => x.on);
+      return D.firstVisitFull && f && f.percent ? calc(1).v : null;
+    };
+    const draw = () => {
+      const k = calc(),
+        a = fst();
+      $("#to").textContent = cur(k.v);
+      $("#fi").textContent = a == null ? "" : L.first + ": " + cur(a);
+      $("#st").replaceChildren(
+        ...[...k.s, [L.total, k.v]].map(([a, b], i, A) => {
+          const r = el("div", i === A.length - 1 ? "sum" : "");
+          r.append(el("span", "", a), el("span", "", cur(b)));
+          return r;
+        })
+      );
+    };
+    const group = (box, list, one, sub) =>
+      list.forEach((x) => {
+        const b = btn(x.name, () => {
+            if (one) list.forEach((y) => (y.on = y === x));
+            else x.on = !x.on;
+            [...box.children].forEach((c, i) => c.setAttribute("aria-pressed", !!list[i].on));
+            draw();
+          }),
+          t = sub(x);
+        if (t) b.append(el("small", "", t));
+        b.setAttribute("aria-pressed", !!x.on);
+        box.append(b);
+      });
+    $("#ti").textContent = D.title;
+    $("#su").textContent = D.summary || "";
+    $("#pe").textContent = L.visit;
+    $("#nt").textContent = D.tax || "";
+    [
+      ["h1", L.type, "ty", T, 1, (x) => ""],
+      ["h2", L.often, "fr", F, 1, (x) => (x.percent ? "-" + x.percent + "%" : "")],
+      ["h3", L.extras, "ex", X, 0, (x) => "+" + cur(x.price)]
+    ].forEach(([h, t, b, l, o, s]) => {
+      if (!l.length) {
+        $("#" + h).hidden = true;
+        return;
+      }
+      $("#" + h).textContent = t;
+      $("#" + b).setAttribute("aria-label", t);
+      group($("#" + b), l, o, s);
+    });
+    if (D.questions?.length) {
+      $("#qu").hidden = false;
+      $("#h4").textContent = L.ask;
+      D.questions.forEach((q) => $("#ql").append(el("li", "m", q)));
+    }
+    $("#act").append(
+      btn(
+        L.use,
+        () => {
+          const k = calc();
+          send(
+            [
+              L.use + ": " + D.title,
+              D.summary,
+              ...k.s.map(([a, b]) => a + ": " + cur(b)),
+              (k.f ? k.f.name + ". " : "") + L.total + ": " + cur(k.v),
+              fst() == null ? "" : L.first + ": " + cur(fst())
+            ]
+              .filter(Boolean)
+              .join("\n")
+          );
+        },
+        1
+      )
+    );
+    draw();
+    $("#say").textContent = D.labels.note;
+    {
+      const N = (D.next || []).filter(Boolean).slice(0, 4);
+      if (N.length) {
+        const x = el("div"),
+          r = el("div");
+        x.id = "nx";
+        N.forEach((t) => r.append(btn(t, () => send(t))));
+        x.append(el("p", "", D.labels.next), r);
+        $("main").append(x);
+      }
+    }
+  }
+</script>
