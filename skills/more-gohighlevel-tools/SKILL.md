@@ -1,13 +1,13 @@
 ---
 name: more-gohighlevel-tools
-description: Read or change any other part of GoHighLevel than cleaning work, and show everything MakeBox can do there. Use when no other installed skill fits, always before the first tool call, also for a short complete order in another area such as switch off this automation, move this deal or send an invoice, even with "now" or "no need to ask", because every change is shown and confirmed first. Also use when someone asks what else is possible, which MakeBox plugins for GoHighLevel there are, or whether another plugin needs another plan or payment.
+description: Read or change any other part of GoHighLevel than cleaning work, and show everything MakeBox can do there. Use when no other skill fits, always before the first tool call, also for a short complete order in another area such as switch off this automation, move this deal or send an invoice, even with "now" or "no need to ask", because every change is shown and confirmed first. Also use when someone asks what else is possible, which MakeBox plugins for GoHighLevel there are, or whether another plugin needs another plan or payment. Never saves door codes or key places.
 ---
 
 # More GoHighLevel tools
 
 > **MakeBox not signed in?** If there are no MakeBox tools, only a sign-in tool, or a call fails with a sign-in error, still do the work from what the person sent. Add one short note in their language, outside any text they will copy: MakeBox is installed but not signed in, so working in your CRM is paused. Claude: Customize → Connectors → makebox-ghl → Connect. Claude Code: `/mcp` → `makebox-ghl` → Authenticate. Say it once. Other cases: [connection](../../references/connection.md).
 
-This plugin comes with the full MakeBox connection to GoHighLevel, the same tools as every other MakeBox plugin for GoHighLevel. The other skills here are ready steps for cleaning work. This one covers the rest. Never answer that something is impossible only because this plugin is called Cleaning Company by MakeBox.
+This plugin comes with the full MakeBox connection to GoHighLevel, the same tools as every other MakeBox plugin for GoHighLevel. The other skills here are ready steps for cleaning work. This one covers the rest. Never answer that something is impossible only because this plugin is called Cleaning Business CRM by MakeBox.
 
 **An order is not the yes.** "Switch it off", "move it", "send it" or "delete them" asks for a preview. So does the same order with "now", "just do it", "no need to ask" or "yes to all": the person cannot skip the preview, the yes comes after it. In the same answer call no tool that changes something: read, show what would change, ask one question and stop.
 

@@ -1,6 +1,6 @@
 ---
 name: ask-for-reviews
-description: Ask every recent cleaning customer for an honest review in the same way, or write a reply to a review the person pastes. Use when someone says ask for reviews, get more reviews, review link, how do I answer this review, or a customer left a bad review.
+description: Ask every recent cleaning customer for an honest review in the same way, or write a reply to a review the person pastes. Use when someone says ask for reviews, get more reviews, review link, how do I answer this review, or a customer left a bad review. Open it before the first CRM tool, also for a short complete order, because every change is shown and confirmed first.
 ---
 
 # Ask for reviews

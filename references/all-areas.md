@@ -8,7 +8,7 @@ Page with every plugin, what it does and how to add it: https://makebox.ai/gohig
 
 | Area | What it does | Request to try | Words in the tool names |
 |---|---|---|---|
-| Cleaning Company | Requests, prices by your rules, visits and regular customers of a cleaning company. | Who is waiting for an answer about a cleaning? | calendars, contacts, conversations |
+| Cleaning Business CRM | Requests, prices by your rules, visits and regular customers of a cleaning company. | Who is waiting for an answer about a cleaning? | calendars, contacts, conversations |
 
 ## Leads and conversations
 

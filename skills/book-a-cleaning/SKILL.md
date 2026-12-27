@@ -1,6 +1,6 @@
 ---
 name: book-a-cleaning
-description: Book a cleaning, a walkthrough or a row of regular visits weekly, every 2 weeks or every 4 weeks, after checking that the team is free for the whole job. Use when someone says book, schedule or put this customer in, find a day for a cleaning, or extend the visits of a regular customer.
+description: Book a cleaning, a walkthrough or a row of regular visits weekly, every 2 weeks or every 4 weeks, after checking that the team is free for the whole job. Use when someone says book, schedule or put this customer in, find a day for a cleaning, or extend the visits of a regular customer. Open it before the first CRM tool, also for a short complete order, because every change is shown and confirmed first.
 ---
 
 # Book a cleaning
@@ -10,7 +10,7 @@ description: Book a cleaning, a walkthrough or a row of regular visits weekly, e
 ## Find out
 
 - **Who.** `ghl_contacts_post_searchcontacts_421bca85` with `query`, `page: 1`, `pageLimit: 10`. Several fit: show the last digits of the phone and ask. Nobody fits: offer to add the person with the name and the phone or email they give.
-- **What.** Type and length of the job, from the price rules or the person. No length known: ask. Do not use the standard length of the calendar for it.
+- **What.** Type and length of the job, from the price rules or the person. No length known: ask.
 - **Which team, when.** As in [calendars and times](../../references/calendar-times.md): the start is free and the whole job fits, with time for the drive.
 - **Already there?** `ghl_contacts_get_getappointmentsforcontact_57add2cd`. Show coming visits.
 - **Price agreed?** If the contact has no `Price per visit` and nobody named one, say so in one line. It does not stop the booking.
@@ -28,7 +28,7 @@ Several dates taken: offer another weekday or team.
 
 ## Show
 
-One table: number, weekday, date, start and end, team. Above it: customer with the last digits of the phone, type, address only for one customer and only if the person needs it. Below it: how many messages may go out by themselves, from the calendar and from automations, as in [changing appointments](../../references/changing-appointments.md). For regular visits: the tag `cleaning-regular` is added first, so the customer does not get a confirmation for each. If an automation for bookings is on and does not look at this tag, or you cannot see its steps, say so.
+One table: number, weekday, date, start and end, team. Above it: customer with the last digits of the phone, type, address only for one customer and only if the person needs it. Below it: how many messages may go out by themselves, from the calendar and from automations, as in [changing appointments](../../references/changing-appointments.md). For regular visits: the tag `cleaning-regular` is added first, so the customer does not get a confirmation for each. If you cannot see that the booking automation looks at this tag, say so.
 
 One question: book these 4 visits? See [before any change](../../references/approval.md).
 

@@ -1,6 +1,6 @@
 ---
 name: change-the-schedule
-description: Move or cancel a cleaning, pause a regular customer, or hand visits to another team when a cleaner is sick or away. Use when someone says reschedule, cancel, skip this week, pause, swap teams, someone called in sick, find a substitute, mark visits as done, or what is on the schedule for a day or a week.
+description: Move or cancel a cleaning, pause a regular customer, or hand visits to another team when a cleaner is sick or away. Use when someone says reschedule, cancel, skip this week, pause, swap teams, someone called in sick, find a substitute, mark visits as done, or what is on the schedule for a day or a week. Open it before the first CRM tool, also for a short complete order, because every change is shown and confirmed first.
 ---
 
 # Change the schedule
@@ -22,14 +22,14 @@ By customer: `ghl_contacts_post_searchcontacts_421bca85`, then `ghl_contacts_get
 3. **Pause:** list every coming visit in the pause and cancel that list after one yes. Show with it that the deal moves to Paused, see [what the setup holds](../../references/crm-setup.md). Ask when to start again. A reminder with `ghl_contacts_post_createtask_7a13d5a7` says only "Ask about restarting" and the date, never that they are away.
 4. **Stop for good:** the same with all coming visits. In the same preview: the deal moves to Stopped first, then the tag `cleaning-regular` comes off with `ghl_contacts_delete_removetags_d721bf40`. Without that stage the customer could get a win-back email; no such stage: offer `cleaning-no-marketing`.
 
-A cancellation fee, or who pays for a visit nobody could do, is the owner's decision. Name it only by the owner's rule.
+Name a cancellation fee only by the owner's rule.
 
 ## A cleaner is away
 
 1. All visits of that team for the time away, with length. Say the number.
 2. For each, in this order: another team that is free for the whole job at the same time; the same team on the next day that works; ask the customer. Two visits must not go to the same free team at once: count a visit you have just placed.
 3. Show one plan: visit, now, after, does the customer have to agree. Tell customers who asked for their usual team.
-4. A new time is not moved before the customer agreed, unless the person says that they did. Write those customers a message first.
+4. A new time is not moved before the customer agreed, unless the person says that they did.
 
 Do not write why the cleaner is away, also not in messages; "a change in our team" is enough.
 

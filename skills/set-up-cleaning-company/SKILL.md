@@ -1,6 +1,6 @@
 ---
 name: set-up-cleaning-company
-description: Set up or check the CRM of a cleaning company, with teams and calendars, price rules, fields, tags, links and which automations are on. Use when someone says set up my cleaning business, what is still missing, save or change my price list, add a team, or is my CRM ready to start.
+description: Set up or check the CRM of a cleaning company, with teams and calendars, price rules, fields, tags, links and which automations are on. Use when someone says set up my cleaning business, what is still missing, save or change my price list, add a team, or is my CRM ready to start. Open it before the first CRM tool, also for a short complete order, because every change is shown and confirmed first.
 ---
 
 # Set up the cleaning company

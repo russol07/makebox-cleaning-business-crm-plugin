@@ -1,6 +1,6 @@
 ---
 name: turn-one-time-into-regular
-description: Find customers who had one cleaning and could become regular, or who have not booked for a while, and write each a personal offer. Use when someone says more regular customers, win back old customers, who has not booked again, offer weekly or every 2 weeks, or who stopped coming.
+description: Find customers who had one cleaning and could become regular, or who have not booked for a while, and write each a personal offer. Use when someone says more regular customers, win back old customers, who has not booked again, offer weekly or every 2 weeks, or who stopped coming. Open it before the first CRM tool, also for a short complete order, because every change is shown and confirmed first.
 ---
 
 # Turn one-time customers into regular ones
@@ -25,7 +25,7 @@ A price only from the owner's rules, see [price rules](../../references/price-ru
 
 ## Write
 
-One message per person, about their own cleaning, three to five short sentences: thanks, the offer to come regularly, one easy question such as "every 2 or every 4 weeks?". No false hurry, no "last spots", no invented praise from other customers. An email with an offer needs a way to say no: "If you'd rather not get offers, just reply no."
+One message per person, about their own cleaning, three to five short sentences: thanks, the offer to come regularly, one easy question such as "every 2 or every 4 weeks?". Exactly one question mark in the message. No false hurry, no "last spots", no invented praise from other customers. An email with an offer needs a way to say no: "If you'd rather not get offers, just reply no."
 
 Somebody was not happy last time: no offer. Suggest a call from the owner.
 

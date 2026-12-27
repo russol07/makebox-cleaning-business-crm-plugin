@@ -1,6 +1,6 @@
-# Cleaning Company by MakeBox
+# Cleaning Business CRM by MakeBox
 
-The office work of a cleaning company in the chat: requests, prices, visits and regular customers.
+A cleaning business CRM you can talk to: requests, prices, visits and regular customers in one chat. The plugin works with the CRM you connect through MakeBox, which is MakeBox CRM or your own GoHighLevel. The plugin alone is not a CRM.
 
 You get all MakeBox tools for GoHighLevel with this plugin, not only cleaning work: more than 700 actions across your CRM. One MakeBox plan covers all the tools and every MakeBox plugin for GoHighLevel. [See them all](https://makebox.ai/gohighlevel-plugins).
 
@@ -26,7 +26,7 @@ You get all MakeBox tools for GoHighLevel with this plugin, not only cleaning wo
 
 Claude picks the right one from your request. Each says what to read, what to show you, when to ask for your yes and how to check the result.
 
-- **Answer cleaning requests:** Show which cleaning requests wait for an answer and write the reply, with the missing questions about size, rooms, type and frequency.
+- **Answer cleaning requests:** Read what cleaning customers wrote, show who waits, write the reply, and save what a customer said.
 - **Ask for reviews:** Ask every recent cleaning customer for an honest review in the same way, or write a reply to a review the person pastes.
 - **Book a cleaning:** Book a cleaning, a walkthrough or a row of regular visits weekly, every 2 weeks or every 4 weeks, after checking that the team is free for the whole job.
 - **Change the schedule:** Move or cancel a cleaning, pause a regular customer, or hand visits to another team when a cleaner is sick or away.
