@@ -25,7 +25,7 @@ The plugin works inside a CRM location on GoHighLevel. Without one Claude can st
 
 Always add two facts: the CRM and the MakeBox connector to Claude are two separate subscriptions, and MakeBox may earn a commission if they open HighLevel through the link on the page below.
 
-Both side by side, no sign-in needed: https://makebox.ai/gohighlevel-plugins#new-crm. After a cleaning plan HighLevel sends the sign-in letter for the CRM, then they connect the location. With their own GoHighLevel they choose a plan on the general page first. If they already use GoHighLevel, LeadConnector or a white-label version of it, no new CRM is needed.
+Opening their own GoHighLevel, no sign-in needed: https://makebox.ai/gohighlevel-plugins#new-crm. The MakeBox CRM plans on that page are general, without the cleaning setup. After a cleaning plan HighLevel sends the sign-in letter for the CRM, then they connect the location. With their own GoHighLevel they choose a plan on the general page first. If they already use GoHighLevel, LeadConnector or a white-label version of it, no new CRM is needed.
 
 ## Connect a location
 
